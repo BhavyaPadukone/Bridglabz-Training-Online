@@ -1,3 +1,5 @@
+package ClassWork;
+
 import java.util.Scanner;
 public class UniversityScore {
     public static void main(String[] args) {

@@ -1,3 +1,5 @@
+package ClassWork;
+
 import java.util.Scanner;
 public class QuadraticRoots {
     public static void main(String[] args) {
