@@ -1,3 +1,5 @@
+package ClassWork;
+
 import java.util.Scanner;
 public class MaximumSubarray {
     public static void main(String[] args) {
