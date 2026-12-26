@@ -1,3 +1,5 @@
+package ClassWork;
+
 import java.util.Scanner;
 public class RotateClockwise {
     public static void main(String[] args) {
